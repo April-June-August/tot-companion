@@ -9,40 +9,40 @@ function getFrontAppName() {
 	return Application("System Events").applicationProcesses.where({ frontmost: true }).name()[0];
 }
 
-function frontBrowser() {
-	const frontAppName = getFrontAppName();
-	// biome-ignore format: -
-	const chromiumVariants = [ "Google Chrome", "Chromium", "Opera", "Vivaldi", "Brave Browser", "Microsoft Edge", "Arc" ];
-	const webkitVariants = ["Safari", "Webkit"];
-	const isChromium = chromiumVariants.some((appName) => frontAppName.startsWith(appName));
-	const isWebKit = webkitVariants.some((appName) => frontAppName.startsWith(appName));
+// function frontBrowser() {
+// 	const frontAppName = getFrontAppName();
+// 	// biome-ignore format: -
+// 	const chromiumVariants = [ "Google Chrome", "Chromium", "Opera", "Vivaldi", "Brave Browser", "Microsoft Edge", "Arc" ];
+// 	const webkitVariants = ["Safari", "Webkit"];
+// 	const isChromium = chromiumVariants.some((appName) => frontAppName.startsWith(appName));
+// 	const isWebKit = webkitVariants.some((appName) => frontAppName.startsWith(appName));
 
-	if (isChromium) return "chromium";
-	else if (isWebKit) return "webkit";
-	return "no browser";
-}
+// 	if (isChromium) return "chromium";
+// 	else if (isWebKit) return "webkit";
+// 	return "no browser";
+// }
 
-function browserTab() {
-	const frontmostApp = Application(getFrontAppName());
-	const browserType = frontBrowser();
+// function browserTab() {
+// 	const frontmostApp = Application(getFrontAppName());
+// 	const browserType = frontBrowser();
 
-	let title, url;
-	if (browserType === "chromium") {
-		// @ts-ignore
-		url = frontmostApp.windows[0].activeTab.url();
-		// @ts-ignore
-		title = frontmostApp.windows[0].activeTab.name();
-	} else if (browserType === "webkit") {
-		// @ts-ignore
-		url = frontmostApp.documents[0].url();
-		// @ts-ignore
-		title = frontmostApp.documents[0].name();
-	} else {
-		app.displayNotification("", { withTitle: "Frontmost app is not a supported browser.", subtitle: "" });
-		return;
-	}
-	return { url: url, title: title };
-}
+// 	let title, url;
+// 	if (browserType === "chromium") {
+// 		// @ts-ignore
+// 		url = frontmostApp.windows[0].activeTab.url();
+// 		// @ts-ignore
+// 		title = frontmostApp.windows[0].activeTab.name();
+// 	} else if (browserType === "webkit") {
+// 		// @ts-ignore
+// 		url = frontmostApp.documents[0].url();
+// 		// @ts-ignore
+// 		title = frontmostApp.documents[0].name();
+// 	} else {
+// 		app.displayNotification("", { withTitle: "Frontmost app is not a supported browser.", subtitle: "" });
+// 		return;
+// 	}
+// 	return { url: url, title: title };
+// }
 
 //──────────────────────────────────────────────────────────────────────────────
 
@@ -52,46 +52,39 @@ function run(argv) {
 	const tot = Application("Tot");
 	tot.includeStandardAdditions = true;
 
-	const quicksaveDot = $.getenv("quicksave_dot");
+	const selectedDot = $.getenv("dot");
 	const appendPrefix = $.getenv("append_prefix");
-	const isBrowser = frontBrowser() !== "no browser";
+	// const isBrowser = frontBrowser() !== "no browser";
 
-	// get selected text
-	const keywordUsed = Boolean(argv[0]);
-	let selectedText;
-	if (keywordUsed) {
-		selectedText = argv[0];
-	} else {
-		app.setTheClipboardTo(""); // empty clipboard in case of no selection
-		Application("System Events").keystroke("c", { using: ["command down"] });
-		delay(0.05);
-		selectedText = app.theClipboard().toString();
-	}
+	// get clipboard text
+	let clipboardText;
+	clipboardText = app.theClipboard().toString();
 
 	// GUARD
-	if (!(selectedText || isBrowser)) return "";
+	if (!clipboardText) return "";
 
 	// determine text
-	let text = "\n" + appendPrefix + selectedText;
-	if (isBrowser) {
-		const { url, title } = browserTab();
-		const mdlink = `[${title}](${url})`;
-		const sep = selectedText ? " " : "";
-		text += sep + mdlink;
-	}
+	let text = "\n" + appendPrefix + clipboardText;
+	// if (isBrowser) {
+	// 	const { url, title } = browserTab();
+	// 	const mdlink = `[${title}](${url})`;
+	// 	const sep = clipboardText ? " " : "";
+	// 	text += sep + mdlink;
+	// }
 
 	// append
-	const empty = tot.openLocation(`tot://${quicksaveDot}/content`).match(/^\s*$/);
+	const empty = tot.openLocation(`tot://${selectedDot}/content`).split("\n").filter(line => line.trim() !== "").length === 0;
 	if (empty) {
-		text.trim(); 
-		tot.openLocation(`tots://${quicksaveDot}/replace?text=${encodeURIComponent(text)}`);
+		tot.openLocation(`tots://${selectedDot}/replace?text=${encodeURIComponent(text.trim())}`);
 	} else {
-		tot.openLocation(`tots://${quicksaveDot}/append?text=${encodeURIComponent(text)}`);
+		tot.openLocation(`tots://${selectedDot}/append?text=${encodeURIComponent(text)}`);
 	} 
 
-	// hide the app
-	const totProcess = Application("System Events").applicationProcesses.byName("Tot");
-	totProcess.visible = false
+	// hide the app if the app you were in is not Tot
+	if (!getFrontAppName().startsWith("Tot")) {
+		const totProcess = Application("System Events").applicationProcesses.byName("Tot");
+		totProcess.visible = false
+	}
 
 	// Pass for Alfred notification
 	return text;

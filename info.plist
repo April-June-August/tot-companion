@@ -4,8 +4,6 @@
 <dict>
 	<key>bundleid</key>
 	<string>de.chris-grieser.tot</string>
-	<key>category</key>
-	<string>⭐️</string>
 	<key>connections</key>
 	<dict>
 		<key>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</key>
@@ -27,7 +25,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>6BB0E44D-7589-40AE-B22B-A01E1E604B88</string>
+				<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -53,11 +51,11 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>9823AB02-76C7-4449-9650-B778A002121E</string>
+				<string>E84312A1-E047-48A6-9789-ABB1023C9F8F</string>
 				<key>modifiers</key>
 				<integer>1048576</integer>
 				<key>modifiersubtext</key>
-				<string>⌘: Append to Tot</string>
+				<string></string>
 				<key>vitoclose</key>
 				<true/>
 			</dict>
@@ -77,7 +75,7 @@
 				<key>modifiers</key>
 				<integer>524288</integer>
 				<key>modifiersubtext</key>
-				<string>⌥: Copy Tot</string>
+				<string>⌥: Copy Dot</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -87,7 +85,7 @@
 				<key>modifiers</key>
 				<integer>262144</integer>
 				<key>modifiersubtext</key>
-				<string>⌃: Delete Tot</string>
+				<string>⌃: Delete Dot</string>
 				<key>vitoclose</key>
 				<true/>
 			</dict>
@@ -105,31 +103,6 @@
 				<false/>
 			</dict>
 		</array>
-		<key>6BB0E44D-7589-40AE-B22B-A01E1E604B88</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>sourceoutputuid</key>
-				<string>AA46D100-FBE5-4DE6-8B1F-0533A8C9ED90</string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-			<dict>
-				<key>destinationuid</key>
-				<string>F63C35AB-EDD8-44D0-AE2E-D47352E8F9D1</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
 		<key>778D7E9A-C113-4942-BC74-276C19AF6F0F</key>
 		<array/>
 		<key>8DE6C12A-AD83-445A-BE00-709A9B916DFB</key>
@@ -137,19 +110,6 @@
 			<dict>
 				<key>destinationuid</key>
 				<string>4AFA85BA-5CEE-4E1B-AF02-4DE9615967E6</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
-		<key>9823AB02-76C7-4449-9650-B778A002121E</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>E84312A1-E047-48A6-9789-ABB1023C9F8F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -196,6 +156,19 @@
 				<false/>
 			</dict>
 		</array>
+		<key>F7251A9A-EAF9-4060-BD52-85D37DA3F355</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>49540ED2-DEDB-41DB-BF6B-FED0EB398A81</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 	</dict>
 	<key>createdby</key>
 	<string>Chris Grieser</string>
@@ -210,29 +183,10 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>argumenttype</key>
-				<integer>0</integer>
-				<key>subtext</key>
-				<string>to Dot #{var:dot}</string>
-				<key>text</key>
-				<string>Append: {query}</string>
-				<key>withspace</key>
-				<true/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.input.keyword</string>
-			<key>uid</key>
-			<string>9823AB02-76C7-4449-9650-B778A002121E</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
-				<integer>68</integer>
+				<integer>0</integer>
 				<key>script</key>
 				<string></string>
 				<key>scriptargtype</key>
@@ -273,6 +227,37 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<true/>
+				<key>focusedappvariablename</key>
+				<string>focusedapp</string>
+				<key>hotkey</key>
+				<integer>17</integer>
+				<key>hotmod</key>
+				<integer>1572864</integer>
+				<key>hotstring</key>
+				<string>T</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>2</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>F7251A9A-EAF9-4060-BD52-85D37DA3F355</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>alfredfiltersresults</key>
 				<true/>
 				<key>alfredfiltersresultsmatchmode</key>
@@ -296,13 +281,15 @@
 				<key>queuemode</key>
 				<integer>1</integer>
 				<key>runningsubtext</key>
-				<string>loading…</string>
+				<string>Loading…</string>
 				<key>script</key>
 				<string></string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
 				<string>./scripts/tot-search.js</string>
+				<key>skipuniversalaction</key>
+				<true/>
 				<key>subtext</key>
 				<string></string>
 				<key>title</key>
@@ -410,15 +397,15 @@
 			<key>config</key>
 			<dict>
 				<key>argumenttype</key>
-				<integer>0</integer>
+				<integer>2</integer>
 				<key>keyword</key>
 				<string>{var:quicksave_keyword}</string>
 				<key>subtext</key>
-				<string>to Dot #{var:quicksave_dot}</string>
+				<string>To Dot #{var:quicksave_dot}</string>
 				<key>text</key>
-				<string>Append: {query}</string>
+				<string>Append Clipboard Content</string>
 				<key>withspace</key>
-				<true/>
+				<false/>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.input.keyword</string>
@@ -474,6 +461,38 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string></string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>4</integer>
+						<key>matchstring</key>
+						<string>\S</string>
+						<key>outputlabel</key>
+						<string>Clipboard appended</string>
+						<key>uid</key>
+						<string>DAC3E3E8-676A-424E-9B1A-33408AA272C9</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string>Clipboard empty</string>
+				<key>hideelse</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>D5B2FECD-F5C9-405C-9595-34A812172444</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>action</key>
 				<integer>0</integer>
 				<key>argument</key>
@@ -483,11 +502,9 @@
 				<key>focusedappvariablename</key>
 				<string>focusedapp</string>
 				<key>hotkey</key>
-				<integer>1</integer>
+				<integer>0</integer>
 				<key>hotmod</key>
-				<integer>1966080</integer>
-				<key>hotstring</key>
-				<string>S</string>
+				<integer>0</integer>
 				<key>leftcursor</key>
 				<false/>
 				<key>modsmode</key>
@@ -501,70 +518,6 @@
 			<string>3DBCAC53-D043-40E5-8BC7-17331F0676DA</string>
 			<key>version</key>
 			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>conditions</key>
-				<array>
-					<dict>
-						<key>inputstring</key>
-						<string>{var:focusedapp}</string>
-						<key>matchcasesensitive</key>
-						<false/>
-						<key>matchmode</key>
-						<integer>1</integer>
-						<key>matchstring</key>
-						<string>com.iconfactory.Tot</string>
-						<key>outputlabel</key>
-						<string>other</string>
-						<key>uid</key>
-						<string>AA46D100-FBE5-4DE6-8B1F-0533A8C9ED90</string>
-					</dict>
-				</array>
-				<key>elselabel</key>
-				<string>Tot</string>
-				<key>hideelse</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.utility.conditional</string>
-			<key>uid</key>
-			<string>6BB0E44D-7589-40AE-B22B-A01E1E604B88</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>conditions</key>
-				<array>
-					<dict>
-						<key>inputstring</key>
-						<string></string>
-						<key>matchcasesensitive</key>
-						<false/>
-						<key>matchmode</key>
-						<integer>4</integer>
-						<key>matchstring</key>
-						<string>\S</string>
-						<key>outputlabel</key>
-						<string>valid</string>
-						<key>uid</key>
-						<string>DAC3E3E8-676A-424E-9B1A-33408AA272C9</string>
-					</dict>
-				</array>
-				<key>elselabel</key>
-				<string>no sel</string>
-				<key>hideelse</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.utility.conditional</string>
-			<key>uid</key>
-			<string>D5B2FECD-F5C9-405C-9595-34A812172444</string>
-			<key>version</key>
-			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -602,29 +555,6 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>0</integer>
-				<key>script</key>
-				<string></string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string>./scripts/open-urls-tot.js</string>
-				<key>type</key>
-				<integer>8</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>F63C35AB-EDD8-44D0-AE2E-D47352E8F9D1</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
 	</array>
 	<key>readme</key>
 	<string>## Usage
@@ -648,8 +578,10 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
+			<key>note</key>
+			<string>Copy dot content</string>
 			<key>xpos</key>
-			<real>305</real>
+			<real>615</real>
 			<key>ypos</key>
 			<real>290</real>
 		</dict>
@@ -658,7 +590,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>xpos</key>
-			<real>455</real>
+			<real>840</real>
 			<key>ypos</key>
 			<real>290</real>
 		</dict>
@@ -669,20 +601,20 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>note</key>
 			<string>Quick Append/Open</string>
 			<key>xpos</key>
-			<real>30</real>
+			<real>85</real>
 			<key>ypos</key>
-			<real>640</real>
+			<real>780</real>
 		</dict>
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>note</key>
-			<string>quick append</string>
+			<string>Quick append from clipboard</string>
 			<key>xpos</key>
-			<real>335</real>
+			<real>310</real>
 			<key>ypos</key>
-			<real>640</real>
+			<real>710</real>
 		</dict>
 		<key>49540ED2-DEDB-41DB-BF6B-FED0EB398A81</key>
 		<dict>
@@ -691,7 +623,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>note</key>
 			<string>show tots</string>
 			<key>xpos</key>
-			<real>30</real>
+			<real>315</real>
 			<key>ypos</key>
 			<real>155</real>
 		</dict>
@@ -700,47 +632,36 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>605</real>
+			<real>695</real>
 			<key>ypos</key>
-			<real>745</real>
+			<real>825</real>
 		</dict>
 		<key>4AFA85BA-5CEE-4E1B-AF02-4DE9615967E6</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>xpos</key>
-			<real>460</real>
+			<real>840</real>
 			<key>ypos</key>
-			<real>410</real>
-		</dict>
-		<key>6BB0E44D-7589-40AE-B22B-A01E1E604B88</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>5</integer>
-			<key>note</key>
-			<string>front app</string>
-			<key>xpos</key>
-			<real>201</real>
-			<key>ypos</key>
-			<real>660</real>
+			<real>435</real>
 		</dict>
 		<key>75635E54-B997-49F2-8E90-9EE10283A669</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>605</real>
+			<real>700</real>
 			<key>ypos</key>
-			<real>625</real>
+			<real>695</real>
 		</dict>
 		<key>778D7E9A-C113-4942-BC74-276C19AF6F0F</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>open</string>
+			<string>Open dot</string>
 			<key>xpos</key>
-			<real>305</real>
+			<real>615</real>
 			<key>ypos</key>
 			<real>155</real>
 		</dict>
@@ -749,20 +670,11 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>delete</string>
+			<string>Delete tot</string>
 			<key>xpos</key>
-			<real>305</real>
+			<real>615</real>
 			<key>ypos</key>
-			<real>410</real>
-		</dict>
-		<key>9823AB02-76C7-4449-9650-B778A002121E</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>10</integer>
-			<key>xpos</key>
-			<real>305</real>
-			<key>ypos</key>
-			<real>30</real>
+			<real>435</real>
 		</dict>
 		<key>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</key>
 		<dict>
@@ -771,49 +683,47 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>note</key>
 			<string>Quick Append</string>
 			<key>xpos</key>
-			<real>30</real>
+			<real>85</real>
 			<key>ypos</key>
-			<real>495</real>
+			<real>640</real>
 		</dict>
 		<key>A9D543B9-9D71-4CF2-9269-623972B72F0F</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>750</real>
+			<real>875</real>
 			<key>ypos</key>
-			<real>745</real>
+			<real>825</real>
 		</dict>
 		<key>D5B2FECD-F5C9-405C-9595-34A812172444</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>485</real>
+			<real>500</real>
 			<key>ypos</key>
-			<real>660</real>
+			<real>730</real>
 		</dict>
 		<key>E84312A1-E047-48A6-9789-ABB1023C9F8F</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>append</string>
+			<string>Append from clipboard</string>
 			<key>xpos</key>
-			<real>465</real>
+			<real>615</real>
 			<key>ypos</key>
-			<real>30</real>
+			<real>15</real>
 		</dict>
-		<key>F63C35AB-EDD8-44D0-AE2E-D47352E8F9D1</key>
+		<key>F7251A9A-EAF9-4060-BD52-85D37DA3F355</key>
 		<dict>
 			<key>colorindex</key>
-			<integer>2</integer>
-			<key>note</key>
-			<string>open URLs in current Tot</string>
+			<integer>5</integer>
 			<key>xpos</key>
-			<real>335</real>
+			<real>85</real>
 			<key>ypos</key>
-			<real>780</real>
+			<real>155</real>
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
@@ -831,9 +741,9 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>keyword</string>
+			<string></string>
 			<key>label</key>
-			<string>Show Dots</string>
+			<string>Show Dots Keyword</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -843,16 +753,16 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>config</key>
 			<dict>
 				<key>default</key>
-				<false/>
+				<true/>
 				<key>required</key>
 				<false/>
 				<key>text</key>
-				<string>include</string>
+				<string></string>
 			</dict>
 			<key>description</key>
-			<string>empty dots</string>
-			<key>label</key>
 			<string></string>
+			<key>label</key>
+			<string>Include Empty Dots</string>
 			<key>type</key>
 			<string>checkbox</string>
 			<key>variable</key>
@@ -862,18 +772,18 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>config</key>
 			<dict>
 				<key>default</key>
-				<string>qq</string>
+				<string>qa</string>
 				<key>placeholder</key>
-				<string>qq</string>
+				<string>qa</string>
 				<key>required</key>
 				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>Keyword</string>
+			<string></string>
 			<key>label</key>
-			<string>Quick Append</string>
+			<string>Quick Append Keyword</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -917,9 +827,9 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 				</array>
 			</dict>
 			<key>description</key>
-			<string>Dot to append to.</string>
-			<key>label</key>
 			<string></string>
+			<key>label</key>
+			<string>Quickly Append to Dot</string>
 			<key>type</key>
 			<string>popupbutton</string>
 			<key>variable</key>
@@ -929,18 +839,18 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>config</key>
 			<dict>
 				<key>default</key>
-				<string>-</string>
+				<string></string>
 				<key>placeholder</key>
-				<string>-</string>
+				<string></string>
 				<key>required</key>
 				<false/>
 				<key>trim</key>
 				<false/>
 			</dict>
 			<key>description</key>
-			<string>appending prefix</string>
-			<key>label</key>
 			<string></string>
+			<key>label</key>
+			<string>Appending Prefix</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
