@@ -3,7 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>de.chris-grieser.tot</string>
+	<string>com.may-june-july.tot</string>
+	<key>category</key>
+	<string>Tools</string>
 	<key>connections</key>
 	<dict>
 		<key>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</key>
@@ -171,9 +173,9 @@
 		</array>
 	</dict>
 	<key>createdby</key>
-	<string>Chris Grieser</string>
+	<string>May June July</string>
 	<key>description</key>
-	<string>Tot.app Integration for Alfred</string>
+	<string>Tot Integration for Alfred</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
@@ -579,7 +581,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>Copy dot content</string>
+			<string>Copy Dot content</string>
 			<key>xpos</key>
 			<real>615</real>
 			<key>ypos</key>
@@ -621,7 +623,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>show tots</string>
+			<string>Show Dots</string>
 			<key>xpos</key>
 			<real>315</real>
 			<key>ypos</key>
@@ -659,7 +661,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>Open dot</string>
+			<string>Open Dot</string>
 			<key>xpos</key>
 			<real>615</real>
 			<key>ypos</key>
@@ -670,7 +672,7 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>note</key>
-			<string>Delete tot</string>
+			<string>Delete Dot</string>
 			<key>xpos</key>
 			<real>615</real>
 			<key>ypos</key>
@@ -881,6 +883,6 @@ Created by [Chris Grieser](https://chris-grieser.de/).</string>
 	<key>version</key>
 	<string>1.4.0</string>
 	<key>webaddress</key>
-	<string>https://chris-grieser.de/</string>
+	<string>https://github.com/Sponge-bink/tot-alfred</string>
 </dict>
 </plist>
