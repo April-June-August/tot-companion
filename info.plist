@@ -559,21 +559,7 @@
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>## Usage
-- Access your Dots via the keyword `tot`.
-	* &lt;kbd&gt;⏎&lt;/kbd&gt; Open the Dot.
-	* &lt;kbd&gt;⌘&lt;/kbd&gt;&lt;kbd&gt;⏎&lt;/kbd&gt; Append to the Dot.
-	* &lt;kbd&gt;⌥&lt;/kbd&gt;&lt;kbd&gt;⏎&lt;/kbd&gt; Copy the contents of the Dot.
-	* &lt;kbd&gt;⌃&lt;/kbd&gt;&lt;kbd&gt;⏎&lt;/kbd&gt; Delete the Dot.
-- Quickly append to a pre-selected Dot via the keyword `qq`.
-- Configure the [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/) for quick appending to a configurable Dot.
-	* If a browser is frontmost, appends the current browser tab as Markdown link.
-	* In any other app, appends the selected text.
-	* If Tot is frontmost, opens all URLs in the current Dot instead.
-
----
-
-Created by [Chris Grieser](https://chris-grieser.de/).</string>
+	<string>[README](https://github.com/Sponge-bink/tot-alfred/blob/main/README.md)</string>
 	<key>uidata</key>
 	<dict>
 		<key>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</key>
