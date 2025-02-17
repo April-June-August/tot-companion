@@ -75,9 +75,9 @@ function run(argv) {
 	// append
 	const empty = tot.openLocation(`tot://${selectedDot}/content`).split("\n").filter(line => line.trim() !== "").length === 0;
 	if (empty) {
-		tot.openLocation(`tots://${selectedDot}/replace?text=${encodeURIComponent(text.trim())}`);
+		tot.openLocation(`tots://${selectedDot}/replace?text=${encodeURIComponent(text.trim().replace(/\r/g, "\n"))}`);
 	} else {
-		tot.openLocation(`tots://${selectedDot}/append?text=${encodeURIComponent(text)}`);
+		tot.openLocation(`tots://${selectedDot}/append?text=${encodeURIComponent(text.replace(/\r/g, "\n"))}`);
 	} 
 
 	// hide the app if the app you were in is not Tot
