@@ -9,10 +9,10 @@
 
 ## Usage
 - Access your Dots via the keyword `tot`.
-	* <kbd>⏎</kbd> Open the Dot.
-	* <kbd>⌘</kbd><kbd>⏎</kbd> Append clipboard content to the Dot.
-	* <kbd>⌥</kbd><kbd>⏎</kbd> Copy the contents of the Dot.
-	* <kbd>⌃</kbd><kbd>⏎</kbd> Delete the Dot.
+	* ⏎ Open the Dot.
+	* ⌘⏎ Append clipboard content to the Dot.
+	* ⌥⏎ Copy the contents of the Dot.
+	* ⌃⏎ Delete the Dot.
 - Quickly append clipboard content to a pre-selected Dot via the keyword `qa`.
 - Configure the [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/) for quick appending to a configurable Dot.
 

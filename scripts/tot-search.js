@@ -5,6 +5,17 @@ ObjC.import('AppKit'); // Import AppKit framework
 const app = Application.currentApplication();
 app.includeStandardAdditions = true;
 
+const iconFileNames = {
+	"🔴": "red-circle-apple.png",
+	"🟠": "orange-circle-apple.png",
+	"🟢": "green-circle-apple.png",
+	"⚪": "white-circle-apple.png",
+	"🟣": "purple-circle-apple.png",
+	"🔵": "blue-circle-apple.png",
+	"🟤": "brown-circle-apple.png",
+	"⚫": "black-circle-apple.png",
+	"🟡": "yellow-circle-apple.png",
+  };
 
 /** @type {AlfredRun} */
 // biome-ignore lint/correctness/noUnusedVariables: Alfred run
@@ -21,21 +32,55 @@ function run() {
 	const tots = [1, 2, 3, 4, 5, 6, 7].map((dot) => {
 		// DOCS https://gist.github.com/chockenberry/d33ef5b6e6da4a3e4aa9b07b093d3c23
 		const content = tot.openLocation(`tot://${dot}/content`);
-		const emptyTot = content.split("\n").filter(line => line.trim() !== "").length === 0;
+		const allLines = content.split(/\r\n|\n|\r|\u2028|\u2029/)
+		const nonEmptyLines = content.split(/\r\n|\n|\r|\u2028|\u2029/).filter(line => line.trim() !== "")
+		const emptyTot = nonEmptyLines.length === 0;
 		if (emptyTot && !showAll) {
 			emptyCount++;
 			return {};
 		}
-		const firstLine = content.split("\n").filter(line => line.trim() !== "")[0];
-		const secondLine = content.split("\n").filter(line => line.trim() !== "")[1];
+		const firstLine = nonEmptyLines[0];
+		const secondLine = nonEmptyLines[1];
 		const icon = totIcons[dot - 1] || " · ";
+
+		// construct subtitle
+		let subtitle;
+
+		if (emptyTot) {
+			subtitle = ""
+		} else {
+			if (allLines.length === 1) {
+				subtitle = "1 line"
+			} else {
+				if (nonEmptyLines.length >= 2) {
+					subtitle = secondLine.trim() + ' - ' + allLines.length + ' lines'
+				} else {
+					subtitle = `${allLines.length} lines`
+				}
+			}
+		}
+
+		// construct icon
+		let iconPath;
+		if (emptyTot) {
+			iconPath = "./icons/radio-button-apple.png"
+		} else {
+			if (icon in iconFileNames) {
+				iconPath = `./icons/${iconFileNames[icon]}`
+			} else {
+				iconPath = "./icons/question-mark.png"
+			}
+		}
 
 		/** @type {AlfredItem} */
 		const item = {
-			title: `${icon} ${emptyTot ? '' : firstLine}`,
-			subtitle: emptyTot ? "Empty" : secondLine,
+			title: `${emptyTot ? "Empty" : firstLine.trim()}`,
+			subtitle: subtitle,
 			match: firstLine + " " + secondLine,
 			arg: dot.toString(),
+			icon: {
+				path: iconPath
+			},
 			mods: {
 				ctrl: { 
 					valid: !emptyTot
@@ -65,3 +110,8 @@ function run() {
 		rerun: 0.2, // so switching keywords works
 	});
 }
+
+// function toUnicodeEscape(char) {
+// 	const code = char.codePointAt(0).toString(16).toUpperCase().padStart(4, "0");
+// 	return "\\u" + code;
+// }
