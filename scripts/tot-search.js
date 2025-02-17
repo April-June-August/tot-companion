@@ -53,7 +53,7 @@ function run() {
 				subtitle = "1 line"
 			} else {
 				if (nonEmptyLines.length >= 2) {
-					subtitle = secondLine.trim() + ' - ' + allLines.length + ' lines'
+					subtitle = secondLine.trim().slice(0, 70) + ' - ' + allLines.length + ' lines'
 				} else {
 					subtitle = `${allLines.length} lines`
 				}
