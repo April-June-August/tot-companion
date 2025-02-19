@@ -82,10 +82,10 @@ function run() {
 				path: iconPath
 			},
 			mods: {
-				ctrl: { 
+				alt: { 
 					valid: !emptyTot
 				}, // delete
-				alt: {
+				ctrl: {
 					arg: content, 
 					valid: !emptyTot
 				}, // copy

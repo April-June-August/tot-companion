@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>com.may-june-july.tot</string>
+	<string>com.may-june-july.totcompanion</string>
 	<key>category</key>
 	<string>Tools</string>
 	<key>connections</key>
@@ -34,8 +34,6 @@
 				<false/>
 			</dict>
 		</array>
-		<key>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</key>
-		<array/>
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<array>
 			<dict>
@@ -75,9 +73,9 @@
 				<key>destinationuid</key>
 				<string>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</string>
 				<key>modifiers</key>
-				<integer>524288</integer>
+				<integer>262144</integer>
 				<key>modifiersubtext</key>
-				<string>⌥: Copy Dot</string>
+				<string>⌃: Copy Dot</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -85,9 +83,9 @@
 				<key>destinationuid</key>
 				<string>8DE6C12A-AD83-445A-BE00-709A9B916DFB</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>524288</integer>
 				<key>modifiersubtext</key>
-				<string>⌃: Delete Dot</string>
+				<string>⌥: Delete Dot</string>
 				<key>vitoclose</key>
 				<true/>
 			</dict>
@@ -192,7 +190,7 @@
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
-	<string>Tot</string>
+	<string>Tot Companion</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -394,27 +392,6 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
-				<true/>
-				<key>removeextension</key>
-				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>📋 Copied</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
-			<key>uid</key>
-			<string>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
@@ -480,37 +457,6 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>action</key>
-				<integer>0</integer>
-				<key>argument</key>
-				<integer>0</integer>
-				<key>focusedappvariable</key>
-				<true/>
-				<key>focusedappvariablename</key>
-				<string>focusedapp</string>
-				<key>hotkey</key>
-				<integer>0</integer>
-				<key>hotmod</key>
-				<integer>0</integer>
-				<key>hotstring</key>
-				<string></string>
-				<key>leftcursor</key>
-				<false/>
-				<key>modsmode</key>
-				<integer>2</integer>
-				<key>relatedAppsMode</key>
-				<integer>0</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.trigger.hotkey</string>
-			<key>uid</key>
-			<string>29185D65-41A5-44C6-9B32-269FC4F6D315</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
@@ -551,6 +497,37 @@
 			<string>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</string>
 			<key>version</key>
 			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<true/>
+				<key>focusedappvariablename</key>
+				<string>focusedapp</string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>hotstring</key>
+				<string></string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>2</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>29185D65-41A5-44C6-9B32-269FC4F6D315</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -652,15 +629,6 @@
 			<key>ypos</key>
 			<real>710</real>
 		</dict>
-		<key>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>10</integer>
-			<key>xpos</key>
-			<real>1145</real>
-			<key>ypos</key>
-			<real>310</real>
-		</dict>
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<dict>
 			<key>colorindex</key>
@@ -729,7 +697,7 @@ https://github.com/vitorgalvao/notificator</string>
 			<key>note</key>
 			<string>Delete Dot</string>
 			<key>xpos</key>
-			<real>620</real>
+			<real>615</real>
 			<key>ypos</key>
 			<real>480</real>
 		</dict>
@@ -747,8 +715,7 @@ https://github.com/vitorgalvao/notificator</string>
 		<key>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</key>
 		<dict>
 			<key>note</key>
-			<string>Notificator to post notifications
-https://github.com/vitorgalvao/notificator</string>
+			<string>Notificator to post notifications</string>
 			<key>xpos</key>
 			<real>845</real>
 			<key>ypos</key>
@@ -757,8 +724,7 @@ https://github.com/vitorgalvao/notificator</string>
 		<key>BAD85EE1-BC41-4AD1-BABC-2328F9F04DB1</key>
 		<dict>
 			<key>note</key>
-			<string>Notificator to post notifications
-https://github.com/vitorgalvao/notificator</string>
+			<string>Notificator to post notifications</string>
 			<key>xpos</key>
 			<real>1135</real>
 			<key>ypos</key>
@@ -776,8 +742,7 @@ https://github.com/vitorgalvao/notificator</string>
 		<key>E7182C0C-48AB-4BBA-B617-351DE43BC273</key>
 		<dict>
 			<key>note</key>
-			<string>Notificator to post notifications
-https://github.com/vitorgalvao/notificator</string>
+			<string>Notificator to post notifications</string>
 			<key>xpos</key>
 			<real>1135</real>
 			<key>ypos</key>
@@ -947,9 +912,9 @@ https://github.com/vitorgalvao/notificator</string>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>If you changed your tot theme, you can specify a comma-separated list of 7 emojis used to indicate your custom tot colors. Use emojis from the following 🔴⚫️🟠🟡🟢🔵🟣🟤⚪️ to have it shown as the icon for each item.</string>
+			<string>If you changed your tot theme, you can specify a comma-separated list of 7 emojis used to indicate your custom tot colors. All circle emojis 🔴⚫️🟠🟡🟢🔵🟣🟤⚪️ are supported.</string>
 			<key>label</key>
-			<string>Tot colors</string>
+			<string>Emojis for Each Dot</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -957,8 +922,8 @@ https://github.com/vitorgalvao/notificator</string>
 		</dict>
 	</array>
 	<key>version</key>
-	<string>1.4.0</string>
+	<string>1.5</string>
 	<key>webaddress</key>
-	<string>https://github.com/Sponge-bink/tot-alfred</string>
+	<string>https://github.com/Sponge-bink/tot-companion</string>
 </dict>
 </plist>
