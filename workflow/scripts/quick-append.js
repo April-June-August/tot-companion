@@ -53,6 +53,7 @@ function run(argv) {
 	tot.includeStandardAdditions = true;
 
 	const selectedDot = $.getenv("dot");
+	console.log(selectedDot)
 	const appendPrefix = $.getenv("append_prefix");
 	// const isBrowser = frontBrowser() !== "no browser";
 

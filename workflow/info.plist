@@ -208,6 +208,29 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./notificator --title 'Finding in Downloads' --message '🤘' --sound 'Frog'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>action</key>
 				<integer>0</integer>
 				<key>argument</key>
@@ -620,7 +643,7 @@
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>695</real>
+			<real>700</real>
 			<key>ypos</key>
 			<real>825</real>
 		</dict>
@@ -674,6 +697,16 @@
 			<real>85</real>
 			<key>ypos</key>
 			<real>640</real>
+		</dict>
+		<key>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</key>
+		<dict>
+			<key>note</key>
+			<string>Notificator to post notifications
+https://github.com/vitorgalvao/notificator</string>
+			<key>xpos</key>
+			<real>845</real>
+			<key>ypos</key>
+			<real>95</real>
 		</dict>
 		<key>A9D543B9-9D71-4CF2-9269-623972B72F0F</key>
 		<dict>
@@ -857,7 +890,7 @@
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>If you changed your tot theme, you can specify a comma-separated list of 7 emojis used to indicate your custom tot colors.</string>
+			<string>If you changed your tot theme, you can specify a comma-separated list of 7 emojis used to indicate your custom tot colors. Use emojis from the following 🔴⚫️🟠🟡🟢🔵🟣🟤⚪️ to have it shown as the icon for each item.</string>
 			<key>label</key>
 			<string>Tot colors</string>
 			<key>type</key>
@@ -866,8 +899,6 @@
 			<string>tot_icons</string>
 		</dict>
 	</array>
-	<key>variablesdontexport</key>
-	<array/>
 	<key>version</key>
 	<string>1.4.0</string>
 	<key>webaddress</key>
