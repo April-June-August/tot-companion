@@ -18,3 +18,7 @@
 
 ## Installation
 [➡️ Download the latest release](./releases/latest)
+
+### Credits
+
+[notificator](https://github.com/vitorgalvao/notificator) is used to post notifications.

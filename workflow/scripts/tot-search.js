@@ -60,7 +60,7 @@ function run() {
 			}
 		}
 
-		// construct icon
+		// construct icon path
 		let iconPath;
 		if (emptyTot) {
 			iconPath = "./icons/radio-button-apple.png"
@@ -92,7 +92,7 @@ function run() {
 				cmd: {
 					arg: "", 
 					subtitle: "Append “" + app.theClipboard().toString().slice(0, 100).trim() + "”", 
-					variables: { dot: dot } 
+					variables: { selected_dot: dot } 
 				}, // append
 			},
 		};

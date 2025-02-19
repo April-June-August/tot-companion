@@ -52,8 +52,16 @@ function run(argv) {
 	const tot = Application("Tot");
 	tot.includeStandardAdditions = true;
 
-	const selectedDot = $.getenv("dot");
-	console.log(selectedDot)
+	var dot_to_append_to;
+
+	if ($.getenv("selected_dot") === "") {
+		// Environment variable "selected_dot" does not exist.
+		// so this is quick append
+		dot_to_append_to = $.getenv("quick_append_to_dot");
+	} else {
+		dot_to_append_to = $.getenv("selected_dot");
+	}
+
 	const appendPrefix = $.getenv("append_prefix");
 	// const isBrowser = frontBrowser() !== "no browser";
 
@@ -74,11 +82,11 @@ function run(argv) {
 	// }
 
 	// append
-	const empty = tot.openLocation(`tot://${selectedDot}/content`).split("\n").filter(line => line.trim() !== "").length === 0;
+	const empty = tot.openLocation(`tot://${dot_to_append_to}/content`).split("\n").filter(line => line.trim() !== "").length === 0;
 	if (empty) {
-		tot.openLocation(`tots://${selectedDot}/replace?text=${encodeURIComponent(text.trim().replace(/\r/g, "\n"))}`);
+		tot.openLocation(`tots://${dot_to_append_to}/replace?text=${encodeURIComponent(text.trim().replace(/\r/g, "\n"))}`);
 	} else {
-		tot.openLocation(`tots://${selectedDot}/append?text=${encodeURIComponent(text.replace(/\r/g, "\n"))}`);
+		tot.openLocation(`tots://${dot_to_append_to}/append?text=${encodeURIComponent(text.replace(/\r/g, "\n"))}`);
 	} 
 
 	// hide the app if the app you were in is not Tot

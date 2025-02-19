@@ -12,7 +12,20 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</string>
+				<string>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>29185D65-41A5-44C6-9B32-269FC4F6D315</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -23,19 +36,6 @@
 		</array>
 		<key>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</key>
 		<array/>
-		<key>3DBCAC53-D043-40E5-8BC7-17331F0676DA</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<array>
 			<dict>
@@ -92,11 +92,11 @@
 				<true/>
 			</dict>
 		</array>
-		<key>4A5614C3-8944-4C7D-89FD-18313D7209F2</key>
+		<key>687435A1-7AB1-4E97-BC34-CB5CFF958187</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A9D543B9-9D71-4CF2-9269-623972B72F0F</string>
+				<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -124,7 +124,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
+				<string>687435A1-7AB1-4E97-BC34-CB5CFF958187</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -137,7 +137,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>75635E54-B997-49F2-8E90-9EE10283A669</string>
+				<string>BAD85EE1-BC41-4AD1-BABC-2328F9F04DB1</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -149,7 +149,20 @@
 			</dict>
 			<dict>
 				<key>destinationuid</key>
-				<string>4A5614C3-8944-4C7D-89FD-18313D7209F2</string>
+				<string>E7182C0C-48AB-4BBA-B617-351DE43BC273</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>E84312A1-E047-48A6-9789-ABB1023C9F8F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>562585B1-C6FC-4FB0-BDE9-A73A85282E22</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -188,6 +201,29 @@
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./notificator --title "✅ Appended to Dot $selected_dot" --message $1 --sound 'Funk'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>562585B1-C6FC-4FB0-BDE9-A73A85282E22</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
 				<integer>0</integer>
 				<key>script</key>
 				<string></string>
@@ -202,29 +238,6 @@
 			<string>alfred.workflow.action.script</string>
 			<key>uid</key>
 			<string>E84312A1-E047-48A6-9789-ABB1023C9F8F</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>script</key>
-				<string>./notificator --title 'Finding in Downloads' --message '🤘' --sound 'Frog'</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>type</key>
-				<integer>11</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</string>
 			<key>version</key>
 			<integer>2</integer>
 		</dict>
@@ -339,6 +352,48 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>autopaste</key>
+				<false/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./notificator --title '📋 Copied' --message $1 --sound 'Frog'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>lastpathcomponent</key>
 				<false/>
 				<key>onlyshowifquerypopulated</key>
@@ -356,25 +411,6 @@
 			<string>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</string>
 			<key>version</key>
 			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>autopaste</key>
-				<false/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
-				<key>ignoredynamicplaceholders</key>
-				<false/>
-				<key>transient</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
-			<key>uid</key>
-			<string>05C47DFA-6E22-4EA4-A341-99651AEBD5AD</string>
-			<key>version</key>
-			<integer>3</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -421,44 +457,56 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>argumenttype</key>
-				<integer>2</integer>
-				<key>keyword</key>
-				<string>{var:quicksave_keyword}</string>
-				<key>subtext</key>
-				<string>To Dot #{var:quicksave_dot}</string>
-				<key>text</key>
-				<string>Append Clipboard Content</string>
-				<key>withspace</key>
+				<key>concurrently</key>
 				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./notificator --title "✅ Appended to Dot $quick_append_to_dot" --message $1 --sound 'Funk'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.input.keyword</string>
+			<string>alfred.workflow.action.script</string>
 			<key>uid</key>
-			<string>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</string>
+			<string>BAD85EE1-BC41-4AD1-BABC-2328F9F04DB1</string>
 			<key>version</key>
-			<integer>1</integer>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
 				<true/>
-				<key>removeextension</key>
+				<key>focusedappvariablename</key>
+				<string>focusedapp</string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>hotstring</key>
+				<string></string>
+				<key>leftcursor</key>
 				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>✅ Appended to Dot #{var:quicksave_dot}</string>
+				<key>modsmode</key>
+				<integer>2</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
+			<string>alfred.workflow.trigger.hotkey</string>
 			<key>uid</key>
-			<string>75635E54-B997-49F2-8E90-9EE10283A669</string>
+			<string>29185D65-41A5-44C6-9B32-269FC4F6D315</string>
 			<key>version</key>
-			<integer>1</integer>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -482,6 +530,27 @@
 			<string>3E08FF65-F031-447F-B9F6-47F8F507D79B</string>
 			<key>version</key>
 			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>{var:quick_append_keyword}</string>
+				<key>subtext</key>
+				<string>To Dot {var:quick_append_to_dot}</string>
+				<key>text</key>
+				<string>Append Clipboard Content</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</string>
+			<key>version</key>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -518,67 +587,45 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>action</key>
-				<integer>0</integer>
 				<key>argument</key>
-				<integer>0</integer>
-				<key>focusedappvariable</key>
-				<true/>
-				<key>focusedappvariablename</key>
-				<string>focusedapp</string>
-				<key>hotkey</key>
-				<integer>0</integer>
-				<key>hotmod</key>
-				<integer>0</integer>
-				<key>leftcursor</key>
+				<string></string>
+				<key>passthroughargument</key>
 				<false/>
-				<key>modsmode</key>
-				<integer>2</integer>
-				<key>relatedAppsMode</key>
-				<integer>0</integer>
+				<key>variables</key>
+				<dict>
+					<key>selected_dot</key>
+					<string></string>
+				</dict>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.trigger.hotkey</string>
+			<string>alfred.workflow.utility.argument</string>
 			<key>uid</key>
-			<string>3DBCAC53-D043-40E5-8BC7-17331F0676DA</string>
+			<string>687435A1-7AB1-4E97-BC34-CB5CFF958187</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./notificator --title "⚠️ No text from keyboard to append" --message '' --sound 'Basso'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>E7182C0C-48AB-4BBA-B617-351DE43BC273</string>
 			<key>version</key>
 			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>soundname</key>
-				<string>Basso</string>
-				<key>systemsound</key>
-				<true/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.playsound</string>
-			<key>uid</key>
-			<string>A9D543B9-9D71-4CF2-9269-623972B72F0F</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
-				<true/>
-				<key>removeextension</key>
-				<false/>
-				<key>text</key>
-				<string></string>
-				<key>title</key>
-				<string>⚠️ No text to append.</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
-			<key>uid</key>
-			<string>4A5614C3-8944-4C7D-89FD-18313D7209F2</string>
-			<key>version</key>
-			<integer>1</integer>
 		</dict>
 	</array>
 	<key>readme</key>
@@ -596,25 +643,23 @@
 			<key>ypos</key>
 			<real>290</real>
 		</dict>
+		<key>29185D65-41A5-44C6-9B32-269FC4F6D315</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>5</integer>
+			<key>xpos</key>
+			<real>90</real>
+			<key>ypos</key>
+			<real>710</real>
+		</dict>
 		<key>3396F88B-AD4F-41F0-9FA7-ED8173F325FF</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>xpos</key>
-			<real>840</real>
+			<real>1145</real>
 			<key>ypos</key>
-			<real>290</real>
-		</dict>
-		<key>3DBCAC53-D043-40E5-8BC7-17331F0676DA</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>5</integer>
-			<key>note</key>
-			<string>Quick Append/Open</string>
-			<key>xpos</key>
-			<real>85</real>
-			<key>ypos</key>
-			<real>780</real>
+			<real>310</real>
 		</dict>
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<dict>
@@ -623,7 +668,7 @@
 			<key>note</key>
 			<string>Quick append from clipboard</string>
 			<key>xpos</key>
-			<real>310</real>
+			<real>725</real>
 			<key>ypos</key>
 			<real>710</real>
 		</dict>
@@ -638,32 +683,33 @@
 			<key>ypos</key>
 			<real>155</real>
 		</dict>
-		<key>4A5614C3-8944-4C7D-89FD-18313D7209F2</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>5</integer>
-			<key>xpos</key>
-			<real>700</real>
-			<key>ypos</key>
-			<real>825</real>
-		</dict>
 		<key>4AFA85BA-5CEE-4E1B-AF02-4DE9615967E6</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>10</integer>
 			<key>xpos</key>
-			<real>840</real>
+			<real>845</real>
 			<key>ypos</key>
-			<real>435</real>
+			<real>480</real>
 		</dict>
-		<key>75635E54-B997-49F2-8E90-9EE10283A669</key>
+		<key>562585B1-C6FC-4FB0-BDE9-A73A85282E22</key>
 		<dict>
-			<key>colorindex</key>
-			<integer>5</integer>
+			<key>note</key>
+			<string>Notificator to post notifications
+https://github.com/vitorgalvao/notificator</string>
 			<key>xpos</key>
-			<real>700</real>
+			<real>850</real>
 			<key>ypos</key>
-			<real>695</real>
+			<real>15</real>
+		</dict>
+		<key>687435A1-7AB1-4E97-BC34-CB5CFF958187</key>
+		<dict>
+			<key>note</key>
+			<string>set selected_dot to "" since this is quick append</string>
+			<key>xpos</key>
+			<real>555</real>
+			<key>ypos</key>
+			<real>740</real>
 		</dict>
 		<key>778D7E9A-C113-4942-BC74-276C19AF6F0F</key>
 		<dict>
@@ -683,9 +729,9 @@
 			<key>note</key>
 			<string>Delete Dot</string>
 			<key>xpos</key>
-			<real>615</real>
+			<real>620</real>
 			<key>ypos</key>
-			<real>435</real>
+			<real>480</real>
 		</dict>
 		<key>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</key>
 		<dict>
@@ -694,9 +740,9 @@
 			<key>note</key>
 			<string>Quick Append</string>
 			<key>xpos</key>
-			<real>85</real>
+			<real>315</real>
 			<key>ypos</key>
-			<real>640</real>
+			<real>710</real>
 		</dict>
 		<key>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</key>
 		<dict>
@@ -706,25 +752,36 @@ https://github.com/vitorgalvao/notificator</string>
 			<key>xpos</key>
 			<real>845</real>
 			<key>ypos</key>
-			<real>95</real>
+			<real>290</real>
 		</dict>
-		<key>A9D543B9-9D71-4CF2-9269-623972B72F0F</key>
+		<key>BAD85EE1-BC41-4AD1-BABC-2328F9F04DB1</key>
 		<dict>
-			<key>colorindex</key>
-			<integer>5</integer>
+			<key>note</key>
+			<string>Notificator to post notifications
+https://github.com/vitorgalvao/notificator</string>
 			<key>xpos</key>
-			<real>875</real>
+			<real>1135</real>
 			<key>ypos</key>
-			<real>825</real>
+			<real>615</real>
 		</dict>
 		<key>D5B2FECD-F5C9-405C-9595-34A812172444</key>
 		<dict>
 			<key>colorindex</key>
 			<integer>5</integer>
 			<key>xpos</key>
-			<real>500</real>
+			<real>915</real>
 			<key>ypos</key>
 			<real>730</real>
+		</dict>
+		<key>E7182C0C-48AB-4BBA-B617-351DE43BC273</key>
+		<dict>
+			<key>note</key>
+			<string>Notificator to post notifications
+https://github.com/vitorgalvao/notificator</string>
+			<key>xpos</key>
+			<real>1135</real>
+			<key>ypos</key>
+			<real>820</real>
 		</dict>
 		<key>E84312A1-E047-48A6-9789-ABB1023C9F8F</key>
 		<dict>
@@ -808,7 +865,7 @@ https://github.com/vitorgalvao/notificator</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
-			<string>quicksave_keyword</string>
+			<string>quick_append_keyword</string>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -854,7 +911,7 @@ https://github.com/vitorgalvao/notificator</string>
 			<key>type</key>
 			<string>popupbutton</string>
 			<key>variable</key>
-			<string>quicksave_dot</string>
+			<string>quick_append_to_dot</string>
 		</dict>
 		<dict>
 			<key>config</key>
