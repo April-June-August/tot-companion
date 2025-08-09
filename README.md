@@ -20,7 +20,7 @@
 - Quickly append clipboard content to a selected Dot via the [configurable](https://www.alfredapp.com/help/workflows/user-configuration/) keyword `qa` or a [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/).
 
 ## Installation
-[➡️ Download the latest release](../../releases/latest)
+[↓ Download the latest release](../../releases/latest)
 
 ### Credits
 
