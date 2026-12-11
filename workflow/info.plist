@@ -184,7 +184,7 @@
 		</array>
 	</dict>
 	<key>createdby</key>
-	<string>May June July</string>
+	<string>Chris Grieser, May June July</string>
 	<key>description</key>
 	<string>Tot Integration for Alfred</string>
 	<key>disabled</key>
@@ -201,7 +201,7 @@
 				<key>escaping</key>
 				<integer>102</integer>
 				<key>script</key>
-				<string>./notificator --title "✅ Appended to Dot $selected_dot" --message $1 --sound 'Funk'</string>
+				<string>./notificator --title "✅ Appended to Dot $selected_dot" --message "$1" --sound 'Funk'</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -632,7 +632,7 @@
 		<key>3E08FF65-F031-447F-B9F6-47F8F507D79B</key>
 		<dict>
 			<key>colorindex</key>
-			<integer>5</integer>
+			<integer>10</integer>
 			<key>note</key>
 			<string>Quick append from clipboard</string>
 			<key>xpos</key>
@@ -662,6 +662,8 @@
 		</dict>
 		<key>562585B1-C6FC-4FB0-BDE9-A73A85282E22</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>3</integer>
 			<key>note</key>
 			<string>Notificator to post notifications
 https://github.com/vitorgalvao/notificator</string>
@@ -672,6 +674,8 @@ https://github.com/vitorgalvao/notificator</string>
 		</dict>
 		<key>687435A1-7AB1-4E97-BC34-CB5CFF958187</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>10</integer>
 			<key>note</key>
 			<string>set selected_dot to "" since this is quick append</string>
 			<key>xpos</key>
@@ -704,7 +708,7 @@ https://github.com/vitorgalvao/notificator</string>
 		<key>A57A67B5-BE58-4F12-91BF-B731B3EEEB75</key>
 		<dict>
 			<key>colorindex</key>
-			<integer>5</integer>
+			<integer>10</integer>
 			<key>note</key>
 			<string>Quick Append</string>
 			<key>xpos</key>
@@ -714,6 +718,8 @@ https://github.com/vitorgalvao/notificator</string>
 		</dict>
 		<key>A79FDA9E-017E-4D8A-A0F8-C785640B51C4</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>3</integer>
 			<key>note</key>
 			<string>Notificator to post notifications</string>
 			<key>xpos</key>
@@ -723,6 +729,8 @@ https://github.com/vitorgalvao/notificator</string>
 		</dict>
 		<key>BAD85EE1-BC41-4AD1-BABC-2328F9F04DB1</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>3</integer>
 			<key>note</key>
 			<string>Notificator to post notifications</string>
 			<key>xpos</key>
@@ -733,7 +741,7 @@ https://github.com/vitorgalvao/notificator</string>
 		<key>D5B2FECD-F5C9-405C-9595-34A812172444</key>
 		<dict>
 			<key>colorindex</key>
-			<integer>5</integer>
+			<integer>10</integer>
 			<key>xpos</key>
 			<real>915</real>
 			<key>ypos</key>
@@ -741,6 +749,8 @@ https://github.com/vitorgalvao/notificator</string>
 		</dict>
 		<key>E7182C0C-48AB-4BBA-B617-351DE43BC273</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>3</integer>
 			<key>note</key>
 			<string>Notificator to post notifications</string>
 			<key>xpos</key>
@@ -921,6 +931,8 @@ https://github.com/vitorgalvao/notificator</string>
 			<string>tot_icons</string>
 		</dict>
 	</array>
+	<key>variablesdontexport</key>
+	<array/>
 	<key>version</key>
 	<string>1.5</string>
 	<key>webaddress</key>

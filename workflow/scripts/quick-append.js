@@ -96,5 +96,5 @@ function run(argv) {
 	}
 
 	// Pass for Alfred notification
-	return text;
+	return text.trim().replace(/\r/g, "\n");
 }
