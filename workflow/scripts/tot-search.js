@@ -5,6 +5,14 @@ ObjC.import('AppKit'); // Import AppKit framework
 const app = Application.currentApplication();
 app.includeStandardAdditions = true;
 
+// `app.theClipboard()` only reads the first pasteboard item and throws
+// "Can't convert types. (-1700)" when that item has no text (e.g. a lone
+// org.nspasteboard.TransientType marker), so read plain text via NSPasteboard.
+function clipboardText() {
+	const s = $.NSPasteboard.generalPasteboard.stringForType($.NSPasteboardTypeString);
+	return s.isNil() ? "" : s.js;
+}
+
 const iconFileNames = {
 	"🔴": "red-circle-apple.png",
 	"🟠": "orange-circle-apple.png",
@@ -91,7 +99,7 @@ function run() {
 				}, // copy
 				cmd: {
 					arg: "", 
-					subtitle: "Append “" + app.theClipboard().toString().slice(0, 100).trim() + "”", 
+					subtitle: "Append “" + clipboardText().slice(0, 100).trim() + "”", 
 					variables: { selected_dot: dot } 
 				}, // append
 			},
